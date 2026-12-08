@@ -1,0 +1,78 @@
+vendor/
+node_modules/
+database.php
+PDO.php
+config.php
+.env
+*.sql
+*.vpp
+*.exe
+ancien*.php
+test*.php
+*.code-workspace
+.vscode/
+mine/
+BG1.PNG
+BG2.PNG
+BG3.PNG
+BG4.PNG
+CLIENT.php
+DROP-DOWN MENU.html
+DROP-DOWN MENU.txt
+HEY.php
+HTMLTABLE.txt
+OBJET.php
+PU-c.php
+PU.php
+Quantity.php
+Quantité-c.php
+Quantité.php
+Untitled-1.txt
+asking user to enter raw and column.js
+base de donnée.txt
+basededonnée.php
+button.php
+c program.html
+calculation.php
+chevron.php
+code-c.php
+code.php
+codejava.js
+continuation with .html
+continuation with c.c
+continuation with c.o
+control.php
+creattable.html
+dates.php
+designation.php
+désignation-c.php
+désignation-c.txt
+firsttest.html
+formulaire.html
+formuliare.html
+id.php
+ifcondition.html
+index.html
+invoices.html
+javabackend.js
+javac.js
+jenny.php
+last.php
+login.html
+login2.html
+login2.php
+merge.php
+mon_script.bat
+montant-c.php
+montant.php
+new.html
+newtable.HT;L
+newtable.HTML
+products.html
+reports.html
+second.js
+settings.html
+stage.js
+tablecontinuation.html
+y.html
+tutorials/
